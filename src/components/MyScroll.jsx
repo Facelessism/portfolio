@@ -66,7 +66,7 @@ const storage = {
     try {
       window[area].setItem(key, JSON.stringify(value));
     } catch {
-    // Ignore storage failures
+      // Ignore storage failures
     }
   },
 };
