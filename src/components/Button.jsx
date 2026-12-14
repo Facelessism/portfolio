@@ -1,3 +1,4 @@
+
 import { Link } from "react-router-dom";
 
 function Button({
@@ -18,17 +19,11 @@ function Button({
     );
   }
 
-  const external = href?.startsWith("http");
-
   return (
     <a
       href={href}
       className={classes}
       download={download || undefined}
-      {...(external && {
-        target: "_blank",
-        rel: "noopener noreferrer",
-      })}
     >
       {children}
     </a>

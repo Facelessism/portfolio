@@ -1,3 +1,4 @@
+
 import Container from "./Container";
 import Button from "./Button";
 
@@ -32,6 +33,13 @@ function Hero() {
                   Download resume
                 </Button>
               )}
+
+              <Button
+                href="https://facelessism.github.io/blogs/"
+                variant="secondary"
+              >
+                My blogs
+              </Button>
             </div>
           </div>
         </div>
